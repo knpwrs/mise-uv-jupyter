@@ -15,6 +15,8 @@ mise run sync   # uv sync: creates .venv with Python 3.14, JupyterLab and ipyker
 mise run lab    # uv run jupyter lab
 ```
 
+mise activates uv's `.venv` in this directory (`python.uv_venv_auto` in `mise.toml`), so `python`, `jupyter` and other installed tools are on your `PATH` without `uv run`. Run `mise run sync` first so the `.venv` exists.
+
 Notebooks run on the project's `.venv`, so anything added with `uv add <package>` can be imported. To install a package from inside a notebook, use `!uv add <package>` (it updates `pyproject.toml` and `uv.lock`), or `%pip install <package>` for a one-off that isn't recorded.
 
 ### VS Code and other editors

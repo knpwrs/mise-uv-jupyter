@@ -1,6 +1,9 @@
 [tools]
 uv = "0.13.13"
 
+[settings]
+python.uv_venv_auto = true
+
 [tasks.sync]
 description = "Install the Python environment and dependencies"
 run = "uv sync"
