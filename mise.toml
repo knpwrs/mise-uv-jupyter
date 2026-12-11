@@ -1,0 +1,10 @@
+[tools]
+uv = "0.13.13"
+
+[tasks.sync]
+description = "Install the Python environment and dependencies"
+run = "uv sync"
+
+[tasks.lab]
+description = "Start JupyterLab with the project environment"
+run = "uv run jupyter lab"
